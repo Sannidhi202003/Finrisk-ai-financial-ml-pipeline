@@ -1,0 +1,50 @@
+{
+  "credit_risk": {
+    "Logistic Regression": {
+      "accuracy": 97.2,
+      "f1": 57.58,
+      "roc_auc": 97.2,
+      "avg_prec": 67.91,
+      "cv_auc": 97.29
+    },
+    "Random Forest": {
+      "accuracy": 96.7,
+      "f1": 32.65,
+      "roc_auc": 96.08,
+      "avg_prec": 65.57,
+      "cv_auc": 95.98
+    },
+    "Gradient Boosting": {
+      "accuracy": 97.3,
+      "f1": 60.87,
+      "roc_auc": 95.72,
+      "avg_prec": 64.74,
+      "cv_auc": 96.24
+    },
+    "SVM (RBF)": {
+      "accuracy": 97.3,
+      "f1": 52.63,
+      "roc_auc": 96.75,
+      "avg_prec": 66.35,
+      "cv_auc": 95.41
+    }
+  },
+  "anomaly_detection": {
+    "isolation_forest_anomalies": 62,
+    "zscore_anomalies": 14,
+    "total_days": 1241,
+    "anomaly_rate_pct": 5.0
+  },
+  "portfolio": {
+    "best_sharpe": 0.9068,
+    "best_return_pct": 24.52,
+    "best_volatility_pct": 22.08,
+    "optimal_weights": {
+      "ALPHA": 0.026,
+      "BETA": 0.0122,
+      "GAMMA": 0.0017,
+      "DELTA": 0.0075,
+      "OMEGA": 0.9527
+    }
+  }
+}
